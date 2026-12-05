@@ -1,18 +1,5 @@
-# Durgesh Kale: portfolio
+# Durgesh Kale
 
-Next.js 15 + Tailwind CSS 4. Static, fast, deployed on Vercel.
+I'm a Computer Science student interested in backend development and applied AI. I enjoy building software, experimenting with new technologies, and solving problems through code.
 
-## Update the site
-Everything (text, projects, skills, links) is in **`src/content/site.ts`**.
-Edit it, commit, push to GitHub, and Vercel redeploys automatically.
-
-- Add a project link: uncomment/add `links: { code: "...", demo: "..." }` on that project.
-- Replace the resume: overwrite `public/Durgesh_Kale_Resume.pdf` (keep the file name).
-- After buying a domain, set `site.url` to `https://yourdomain`.
-
-## Run locally
-```bash
-npm install
-npm run dev     # http://localhost:3000
-npm run build   # production build check
-```
+This portfolio showcases my projects, technical skills, and work as I continue to grow as a developer.
